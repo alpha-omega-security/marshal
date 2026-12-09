@@ -2,6 +2,8 @@ module github.com/alpha-omega-security/marshal
 
 go 1.26.4
 
+toolchain go1.27.5
+
 require (
 	github.com/ecosyste-ms/ecosystems-go v0.2.0
 	github.com/git-pkgs/sbom v0.1.2
